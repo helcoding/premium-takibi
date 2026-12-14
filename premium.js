@@ -1,5 +1,5 @@
 /**
- * Tribal Wars / Klanlar — Premium Takibi
+ *  Tribal Wars / Klanlar — Premium Takibi
  * Yapımcı: HelmeS
  */
 (() => {
